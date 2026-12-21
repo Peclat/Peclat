@@ -14,6 +14,16 @@ Sou profissional de **infraestrutura de TI**, com experiência em suporte técni
 
 Tenho interesse em automação, segurança da informação, cloud computing e desenvolvimento de soluções para infraestrutura.
 
+Também desenvolvo projetos próprios, como o **Palanque**, um jogo de navegador em JavaScript.
+
+<br>
+
+<img src="assets/titulo-projetos.svg" width="100%" alt="Projetos em destaque">
+
+<a href="https://palanques.netlify.app"><img src="assets/card-palanque.svg" width="100%" alt="Palanque: simulador de carreira política brasileira, jogo de navegador em JavaScript. Jogar em palanques.netlify.app"></a>
+
+<a href="https://github.com/Peclat/enterprise-network-packet-tracer"><img src="assets/card-rede.svg" width="100%" alt="Rede corporativa com matriz e filial no Cisco Packet Tracer: VLANs, DHCP, roteamento, ACLs, SSH, Port Security e NAT/PAT"></a>
+
 <br>
 
 <img src="assets/titulo-stack.svg" width="100%" alt="Tecnologias e ferramentas">
@@ -23,6 +33,7 @@ Tenho interesse em automação, segurança da informação, cloud computing e de
   <img src="assets/icons/linux.svg" width="52" alt="Linux" title="Linux">
   <img src="assets/icons/powershell.svg" width="52" alt="PowerShell" title="PowerShell">
   <img src="assets/icons/python.svg" width="52" alt="Python" title="Python">
+  <img src="assets/icons/javascript.svg" width="52" alt="JavaScript" title="JavaScript">
   <img src="assets/icons/php.svg" width="52" alt="PHP" title="PHP">
   <img src="assets/icons/mysql.svg" width="52" alt="MySQL" title="MySQL">
   <img src="assets/icons/git.svg" width="52" alt="Git" title="Git">
