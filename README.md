@@ -48,8 +48,7 @@ Tenho interesse em automação, segurança da informação, cloud computing e de
 <img src="assets/titulo-stats.svg" width="100%" alt="Estatísticas do GitHub">
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Peclat&show_icons=true&theme=tokyonight&hide_border=true&disable_animations=true" alt="Estatísticas do GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Peclat&layout=compact&theme=tokyonight&hide_border=true&disable_animations=true" alt="Linguagens mais usadas">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Peclat&show_icons=true&theme=tokyonight&hide_border=true&disable_animations=true" alt="Estatísticas do GitHub">
 </p>
 
 <p align="center"><b>Construindo, aprendendo e evoluindo na tecnologia.</b></p>
