@@ -10,11 +10,11 @@
 
 <img src="assets/titulo-sobre.svg" width="100%" alt="Sobre mim">
 
-Sou profissional de **infraestrutura de TI**, com experiência em suporte técnico, administração de redes e ambientes Microsoft.
+Oi, eu sou o Caio, analista de infraestrutura. No dia a dia eu atendo chamados, cuido da rede e do ambiente Microsoft e, sempre que dá, automatizo alguma tarefa repetitiva com PowerShell.
 
-Tenho interesse em automação, segurança da informação, cloud computing e desenvolvimento de soluções para infraestrutura.
+Gosto de aprender montando as coisas. Um exemplo é o laboratório de rede de uma empresa com matriz e filial que fiz no Packet Tracer. Os próximos assuntos da lista são segurança e cloud.
 
-Também desenvolvo projetos próprios, como o **Palanque**, um jogo de navegador em JavaScript.
+Nas horas vagas eu programo. Meu maior projeto até agora é o **Palanque**, um jogo de navegador em JavaScript em que você cria um candidato e tenta fazer carreira na política. Ele está no ar e dá para jogar.
 
 <br>
 
@@ -59,7 +59,7 @@ Também desenvolvo projetos próprios, como o **Palanque**, um jogo de navegador
 <img src="assets/titulo-stats.svg" width="100%" alt="Estatísticas do GitHub">
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Peclat&show_icons=true&theme=tokyonight&hide_border=true&disable_animations=true" alt="Estatísticas do GitHub">
+  <img height="120" src="https://github-readme-stats.vercel.app/api?username=Peclat&show_icons=true&theme=tokyonight&hide_border=true&disable_animations=true&hide_title=true&hide=prs,issues,contribs" alt="Estatísticas do GitHub">
 </p>
 
-<p align="center"><b>Construindo, aprendendo e evoluindo na tecnologia.</b></p>
+<p align="center">Quer trocar uma ideia sobre redes, infraestrutura ou sobre o Palanque? Me chama no <a href="https://www.linkedin.com/in/caio-peclat-a48828261">LinkedIn</a>.</p>
