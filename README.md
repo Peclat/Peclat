@@ -22,7 +22,7 @@ Nas horas vagas eu programo. Meu maior projeto até agora é o **Palanque**, um 
 
 <a href="https://palanques.netlify.app"><img src="assets/card-palanque.svg" width="100%" alt="Palanque: simulador de carreira política brasileira, jogo de navegador em JavaScript. Jogar em palanques.netlify.app"></a>
 
-<a href="https://github.com/Peclat/enterprise-network-packet-tracer"><img src="assets/card-rede.svg" width="100%" alt="Rede corporativa com matriz e filial no Cisco Packet Tracer: VLANs, DHCP, roteamento, ACLs, SSH, Port Security e NAT/PAT"></a>
+<a href="https://github.com/Peclat/enterprise-network-packet-tracer"><img src="assets/card-rede-topologia.svg" width="100%" alt="Rede corporativa com matriz e filial no Cisco Packet Tracer: VLANs, DHCP, roteamento, ACLs, SSH, Port Security e NAT/PAT"></a>
 
 <a href="https://github.com/Peclat/painel-contencao-nginx"><img src="assets/card-nginx.svg" width="100%" alt="Painel de contenção do nginx: lê os logs do nginx e mostra em gráficos ECharts bloqueios, limites, cache, ofensores e a saúde do servidor, com relatório em PDF"></a>
 
