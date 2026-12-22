@@ -22,7 +22,7 @@ Nas horas vagas eu programo. Meu maior projeto até agora é o **Palanque**, um 
 
 <a href="https://palanques.netlify.app"><img src="assets/card-palanque.svg" width="100%" alt="Palanque: simulador de carreira política brasileira, jogo de navegador em JavaScript. Jogar em palanques.netlify.app"></a>
 
-<a href="https://peclat.github.io/planejador-vlsm/"><img src="assets/card-planejador-vlsm.svg" width="100%" alt="Planejador de VLSM: divide uma rede IPv4 entre os setores, monta a tabela VLSM e gera VLANs, trunk, dot1Q e DHCP para o Packet Tracer. Usar em peclat.github.io/planejador-vlsm"></a>
+<a href="https://peclat.github.io/planejador-vlsm/"><img src="assets/card-planejador-vlsm.svg" width="100%" alt="Planejador de VLSM: divide uma rede IPv4 entre os setores, monta a tabela VLSM e gera VLANs, trunk, dot1Q e DHCP para o Packet Tracer, com um desafio de VLSM novo todo dia. Usar em peclat.github.io/planejador-vlsm"></a>
 
 <a href="https://github.com/Peclat/enterprise-network-packet-tracer"><img src="assets/card-rede-topologia.svg" width="100%" alt="Rede corporativa com matriz e filial no Cisco Packet Tracer: VLANs, DHCP, roteamento, ACLs, SSH, Port Security e NAT/PAT"></a>
 
